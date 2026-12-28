@@ -44,6 +44,8 @@ The project explores France's performance throughout the tournament, combining s
 
 **Key objective:** Understand performance patterns and relevant factors behind France's tournament campaign.
 
+[View project](france-world-cup-2022/)
+
 ---
 
 ### 3. Girona vs. Real Sociedad | Match Analysis
@@ -54,6 +56,8 @@ The project examines match performance through relevant indicators and tactical 
 
 **Key objective:** Connect match statistics with the development of the game and the performance of both teams.
 
+[View project](girona-real-sociedad/)
+
 ---
 
 ### 4. Málaga CF | Player Scouting Analysis
@@ -63,6 +67,8 @@ The project examines match performance through relevant indicators and tactical 
 The report explores individual performance through football metrics and comparative analysis.
 
 **Key objective:** Support player assessment through structured statistical information.
+
+[View project](malaga-cf-scouting/)
 
 ---
 
