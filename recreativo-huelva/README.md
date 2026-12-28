@@ -34,3 +34,5 @@ Tactical interpretations are based on the available statistical evidence and sho
 ## Author
 
 Mario Calderón
+
+Industrial Engineer | Data Analytics | Artificial Intelligence Applied to Sport
